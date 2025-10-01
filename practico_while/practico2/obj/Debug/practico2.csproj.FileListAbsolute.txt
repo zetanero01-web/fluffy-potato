@@ -1,0 +1,7 @@
+C:\Users\UCLAB825\Downloads\practico_while\practico2\bin\Debug\practico2.exe.config
+C:\Users\UCLAB825\Downloads\practico_while\practico2\bin\Debug\practico2.exe
+C:\Users\UCLAB825\Downloads\practico_while\practico2\bin\Debug\practico2.pdb
+C:\Users\UCLAB825\Downloads\practico_while\practico2\obj\Debug\practico2.csproj.AssemblyReference.cache
+C:\Users\UCLAB825\Downloads\practico_while\practico2\obj\Debug\practico2.csproj.CoreCompileInputs.cache
+C:\Users\UCLAB825\Downloads\practico_while\practico2\obj\Debug\practico2.exe
+C:\Users\UCLAB825\Downloads\practico_while\practico2\obj\Debug\practico2.pdb

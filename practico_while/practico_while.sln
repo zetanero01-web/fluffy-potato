@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36327.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "practico_while", "practico_while\practico_while.csproj", "{1DAB6F21-C523-4078-9D89-1A36C0CA05C8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "practico2", "practico2\practico2.csproj", "{7EB1B3D3-4380-4AFA-80F2-F605857453F7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1DAB6F21-C523-4078-9D89-1A36C0CA05C8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1DAB6F21-C523-4078-9D89-1A36C0CA05C8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1DAB6F21-C523-4078-9D89-1A36C0CA05C8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1DAB6F21-C523-4078-9D89-1A36C0CA05C8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7EB1B3D3-4380-4AFA-80F2-F605857453F7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7EB1B3D3-4380-4AFA-80F2-F605857453F7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7EB1B3D3-4380-4AFA-80F2-F605857453F7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7EB1B3D3-4380-4AFA-80F2-F605857453F7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FB3FC4A6-A907-47BE-89F8-F237052DCF99}
+	EndGlobalSection
+EndGlobal
